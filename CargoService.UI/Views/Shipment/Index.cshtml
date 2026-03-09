@@ -1,0 +1,22 @@
+﻿@model List<CargoShipment>
+
+<h2>Shipments</h2>
+
+<a href="/Shipment/Create" class="btn btn-primary">Create Shipment</a>
+
+<table class="table">
+    <tr>
+        <th>Origin</th>
+        <th>Destination</th>
+        <th>Weight</th>
+    </tr>
+
+    @foreach (var s in Model)
+    {
+        <tr>
+            <td>@s.Origin</td>
+            <td>@s.Destination</td>
+            <td>@s.Weight</td>
+        </tr>
+    }
+</table>

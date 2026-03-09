@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="CargoService.API/CargoService.API.csproj" />
+  <Project Path="CargoService.UI/CargoService.UI.csproj" />
+</Solution>
